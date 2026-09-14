@@ -195,6 +195,7 @@ export const varki = [
 {name: 'Вар. пов-ть GENESIS 60 IV G2', price: 400},
 {name: 'Вар. пов-ть GENESIS 60 WH G2', price: 400},
 {name: 'Вар. пов-ть GENESIS max 60 BL', price: 400},
+{name: 'Вар. пов-ть GRUND 60 BL/S', price: 400},
 {name: 'Вар. пов-ть LAUREL 30 BL', price: 400},
 {name: 'Вар. пов-ть LAUREL 45 BL', price: 400},
 {name: 'Вар. пов-ть LAUREL 60 BL', price: 400},
