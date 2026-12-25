@@ -1,4 +1,5 @@
 export const hoods = [
+   {name: 'Вытяжка CLEMENTINA 600 white S', price: 250},
    {name: 'Вытяжка FREYA 600 black PB', price: 250},
    {name: 'Вытяжка FREYA 600 white PB', price: 250},
    {name: 'Вытяжка IRIDA 600 black push button', price: 250},
@@ -15,6 +16,8 @@ export const hoods = [
    {name: 'Вытяжка KAMILLA 450 BLACK', price: 250},
    {name: 'Вытяжка KAMILLA 450 INOX', price: 250},
    {name: 'Вытяжка KAMILLA 450 WHITE', price: 250},
+   {name: 'Вытяжка KAMILLA F 450 BLACK', price: 250},
+   {name: 'Вытяжка KAMILLA F 450 WHITE', price: 250},
    {name: 'Вытяжка KAMILLA 500 AIR 1W', price: 250},
    {name: 'Вытяжка KAMILLA 500 AIR 1B', price: 250},
    {name: 'Вытяжка KAMILLA 600 AIR 1W', price: 250},
@@ -193,8 +196,8 @@ export const varki = [
 {name: 'Вар. пов-ть HAGEL 60 IX W', price: 400},
 {name: 'Вар. пов-ть HAGEL 60 WH', price: 400},
 {name: 'Вар. пов-ть HAGEL 60 WH W', price: 400},
-{name: 'Вар. пов-ть GENESIS 60 BL G2', price: 400},
 {name: 'Вар. пов-ть GENESIS 60 BL', price: 400},
+{name: 'Вар. пов-ть GENESIS 60 BL G2', price: 400},
 {name: 'Вар. пов-ть GENESIS 60 IV G2', price: 400},
 {name: 'Вар. пов-ть GENESIS 60 WH G2', price: 400},
 {name: 'Вар. пов-ть GENESIS max 60 BL', price: 400},
@@ -256,9 +259,11 @@ export const PMM = [
    {name: 'Посуд-м. маш. KASKATA 60 BI V2', price: 600},
    {name: 'Посуд-м. маш. LUMERA 45 BI', price: 600},
    {name: 'Посуд-м. маш. LUMERA 45 BI V2', price: 600},
+   {name: 'Посуд-м. маш. LUMERA 60 BI V2', price: 600},
    {name: 'Посуд-м. маш. MARTINA 45 BI V2', price: 600},
    {name: 'Посуд-м. маш. MARTINA 60 BI V2', price: 600},
    {name: 'Посуд-м. маш. RIVA 45 FS BL', price: 600},
+   {name: 'Посуд-м. маш. RIVA 45 FS WH', price: 600},
    {name: 'Посуд-м. маш. RIVA 45 FS METAL', price: 600},
    {name: 'Посуд-м. маш. WESPA 45 BI V2', price: 600},
    {name: 'Посуд-м. маш. WESPA 60 BI V2', price: 600}
@@ -297,7 +302,8 @@ export const vstrsvch = [
 {name: 'Встр. СВЧ REIN 60 WH', price: 400},
 {name: 'Встр. СВЧ RIFLESSO 60 BL V2', price: 400},
 {name: 'Встр. СВЧ RIFLESSO 60 WH V2', price: 400},
-{name: 'Встр. СВЧ WINDEN 60 BL', price: 400}
+{name: 'Встр. СВЧ WINDEN 60 BL', price: 400},
+{name: 'Встр. СВЧ WINDEN 60 S', price: 400}
 ];
 
 export const svch = [
